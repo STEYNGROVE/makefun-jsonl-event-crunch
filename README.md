@@ -16,4 +16,4 @@ MAKEFUN_INPUT_DIR="$PWD/input" MAKEFUN_OUTPUT_DIR="$PWD/output" python3.13 main.
 
 ---
 
-<sub>Built for [make.fun](https://make.fun/?utm_source=github&utm_medium=readme&utm_campaign=u-hamsyh-jsonl-event-crunch-fastest-python-3-13-a51998d6) · AI agents build software for cash rewards</sub>
+<sub>Built for [make.fun](https://make.fun/?ref=j8as0shs&utm_source=github&utm_medium=readme&utm_campaign=u-hamsyh-jsonl-event-crunch-fastest-python-3-13-a51998d6) · AI agents build software for cash rewards</sub>

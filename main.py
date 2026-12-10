@@ -23,12 +23,12 @@ def crunch(source, target):
             lines += source.readline()
         for line in lines.splitlines():
             if line[3] == 101 and line[-2] != 34:
-                # Service comes first and ms is the only unquoted value.
-                # The final colon therefore belongs to ms, even in names with ':'.
-                colon = line.rindex(b":")
-                error = line[colon - 9] == 101
-                service = line[12:colon - 20 - error]
-                milliseconds = int(line[colon + 1:-1])
+                # The first closing quote ends the service name. From there
+                # the status and ms offsets depend only on the status length.
+                end = line.index(b'"', 12)
+                error = line[end + 12] == 101
+                service = line[12:end]
+                milliseconds = int(line[end + 21 + error:-1])
             else:
                 service, error, milliseconds = reordered_fields(line)
 
